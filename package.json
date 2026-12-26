@@ -1,0 +1,11 @@
+{
+  "name": "visionara-web",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "node serve.mjs",
+    "build": "node build.mjs",
+    "deploy": "node build.mjs && npx --yes firebase-tools@16.0.1 deploy --only hosting"
+  }
+}
